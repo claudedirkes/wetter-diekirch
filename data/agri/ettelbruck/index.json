@@ -1,7 +1,7 @@
 {
  "quelle": "AgriMeteo Luxembourg – Station Ettelbruck (254 m), CC0 – agrimeteo.lu",
  "hinweis": "Temperatur-Minimum/-Maximum aus Stundenmitteln.",
- "stand": "2026-12-09",
+ "stand": "2026-12-10",
  "jahre": {
   "2004": {
    "von": "2004-09-18",
@@ -137,9 +137,9 @@
   },
   "2026": {
    "von": "2026-01-01",
-   "bis": "2026-12-08",
-   "tage": 331,
-   "regen_summe": 654.3
+   "bis": "2026-12-09",
+   "tage": 332,
+   "regen_summe": 657.0
   }
  }
 }
